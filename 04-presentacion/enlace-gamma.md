@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:** [(https://gamma.app/docs/Un-lodge-listo-para-recibir-turismo-regional-mm4ewhoi3fhvdh4)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
