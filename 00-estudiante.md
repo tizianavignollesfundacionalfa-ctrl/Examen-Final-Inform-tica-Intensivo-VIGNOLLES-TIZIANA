@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre:** Vignolles Tiziana Kanke
+- **Tecnicatura:** Tecnicatura en Comercio Exterior y Despachante de Aduana.
+- **Cohorte / turno:** Informatica Intensivo.
+- **Fecha:** 19/12/2026
